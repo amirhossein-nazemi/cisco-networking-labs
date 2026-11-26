@@ -14,7 +14,8 @@ A hands-on Cisco networking lab focused on VLAN configuration, 802.1q trunking, 
 
 ## Network Design
 
-| VLAN | Name       | Network        |
+| VLAN |    Name    | Network        |
+|------|------------|----------------|
 |  10  |    sale    | 172.29.10.0/24 |
 |  20  | Management | 172.29.20.0/24 |
 |  30  | Accountant | 172.29.30.0/24 |
