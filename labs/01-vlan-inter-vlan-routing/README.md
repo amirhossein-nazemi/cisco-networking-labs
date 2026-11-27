@@ -61,7 +61,7 @@ The following tests were performed:
 
 ![Trunk_Verification](screenshots/trunk-Verification.png)
 
-##Inter-VLAN Connectivity
+## Inter-VLAN Connectivity
 
 **Accounting to Sales:**
 
